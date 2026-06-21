@@ -84,6 +84,13 @@ export interface IdentityCard {
   createdAt: number
 }
 
+export interface Favorite {
+  id: string
+  name: string
+  archiveIds: string[]
+  createdAt: number
+}
+
 export interface UserProfile {
   nickname: string
   avatar: string
